@@ -1,0 +1,13 @@
+#!name=飞书直连（Feishu Direct）
+#!desc=强制飞书与 Lark API、OAuth、长连接及图片资源域名走 DIRECT 直连，避免代理导致 TLS 握手异常（适用于 lark-cli、飞书桥接、Wseven 实时可发定时巡检与打卡通知）
+
+[Rule]
+DOMAIN-SUFFIX,feishu.cn,DIRECT
+DOMAIN-SUFFIX,feishucdn.com,DIRECT
+DOMAIN-SUFFIX,feishu.net,DIRECT
+DOMAIN-SUFFIX,larkoffice.com,DIRECT
+DOMAIN-SUFFIX,larksuite.com,DIRECT
+DOMAIN-SUFFIX,larksuitecdn.com,DIRECT
+DOMAIN-SUFFIX,larkcloud.com,DIRECT
+DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN-SUFFIX,bytetos.com,DIRECT
